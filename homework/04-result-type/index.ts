@@ -10,7 +10,7 @@
 // Ervin Howell
 // HTTP 404
 
-import { object } from "motion/react-client";
+
 
 const API = "https://jsonplaceholder.typicode.com";
 

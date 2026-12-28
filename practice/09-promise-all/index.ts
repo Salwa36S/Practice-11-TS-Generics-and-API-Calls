@@ -10,7 +10,7 @@
 // Leanne Graham
 // 11 of 20
 
-import { response } from "express";
+
 
 const API = "https://jsonplaceholder.typicode.com";
 async function getJson<T>(path: string): Promise<T> {
